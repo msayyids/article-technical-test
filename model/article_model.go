@@ -1,12 +1,12 @@
 package model
 
 type ArticleRequest struct {
-	AuthorId string `json:"author_id" validate:"required"`
+	AuthorId int    `json:"author_id" validate:"required"`
 	Title    string `json:"title" validate:"required"`
 	Body     string `json:"body" validate:"required"`
 }
 type Author struct {
-	Id   string `json:"id"`
+	Id   int    `json:"id"`
 	Name string `json:"name"`
 }
 
